@@ -1,0 +1,6 @@
+name = "lubsza-astro"
+compatibility_date = "2026-08-24"
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
