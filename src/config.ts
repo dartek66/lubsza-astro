@@ -1,225 +1,199 @@
-/** Popular: theme configuration ("Your Community" starter skeleton).
- *  The neutral baseline adopters copy, and the default active site: the
- *  Astro counterpart of the Hugo theme's exampleSite. See README. */
+/** Popular: theme configuration for the Lubsza Lokalnie community blog. */
 
 export const SITE = {
-  title: "Your Community",
-  tagline: "A starter site for the Popular theme",
-  description: "Describe your community here.",
-  brandName: "Your",
-  brandSub: "Community",
-  logo: '/images/logo.png',
-  favicon: '/images/logo.png',
-  ogImage: '/images/hero.png',
-  locale: 'en-US',
-  landAcknowledgement: "Add your community's land acknowledgement or welcome statement here, this starter keeps it as a placeholder.",
-  // The community lives in chat between events. Set this and a "Join the chat"
-  // button appears in the home hero and footer, and in the no-events empty
-  // state. Platform-agnostic: Discord, Slack, Matrix, Zulip all fit.
-  community: { chat: { url: 'https://example.com/chat', label: 'Join the chat' } },
-  // Turn on the "Your name here?" invite card at the end of the speakers list,
-  // pointing to /speak/. Off by default.
-  speakers: { invite: true },
-  // Enable the /talks/ archive (aggregates every event recording and slide
-  // deck). Off by default so sites without recordings do not grow an empty
-  // page; the Hugo counterpart is creating content/talks/_index.md.
-  talks: true,
+  title: "Lubsza Lokalnie",
+  tagline: "Nowoczesny blog o sprawach gminy Lubsza, lokalnych inicjatywach i codziennym życiu mieszkańców.",
+  description: "Aktualności, historie, galeria zdjęć i archiwum artykułów dla mieszkańców gminy Lubsza.",
+  brandName: "Lubsza",
+  brandSub: "Lokalnie",
+  logo: '/images/lubsza-logo.svg',
+  favicon: '/images/lubsza-logo.svg',
+  ogImage: '/images/lubsza-hero.svg',
+  locale: 'pl-PL',
+  landAcknowledgement: "Lubsza Lokalnie to obywatelski blog tworzony z myślą o mieszkańcach gminy Lubsza i okolicznych miejscowości.",
+  community: { chat: { url: '/get-involved/', label: 'Dołącz do redakcji' } },
+  coc: { contact: 'redakcja@example.com' },
 };
 
 /* UI strings. Translate your site by editing these values; keys map 1:1 to
    the Hugo theme's i18n/en.toml (see PARITY.md). */
 export const STRINGS: Record<string, string> = {
-  skipToContent: 'Skip to content',
-  primaryNav: 'Primary',
-  toggleMenu: 'Toggle menu',
-  nextMeetup: 'Next meetup',
-  venueTba: 'Venue to be announced',
-  eventCancelled: 'Cancelled',
-  rsvp: 'RSVP',
-  rsvpExternal: 'RSVP on Luma',
-  allEvents: 'All events',
-  allSpeakers: 'All speakers',
-  allVenues: 'All venues',
-  allOrganizers: 'All organizers',
-  comingUp: 'Coming up',
-  upcomingEvents: 'Upcoming events',
-  upcomingLead: 'Save your seat early, space is limited and our rooms fill up.',
-  noUpcomingEvents: 'Nothing on the calendar right now, follow us to hear when the next one lands.',
-  lookingBack: 'Looking back',
-  pastEvents: 'Past events',
-  venueWanted: 'Venue wanted',
-  confirmed: 'Confirmed',
-  fromTheBlog: 'From the blog',
-  latestFromCommunity: 'Latest from our community',
-  readTheBlog: 'Read the blog',
-  allPosts: 'All posts',
-  filterLabel: 'Filter:',
-  filterAll: 'All',
-  subscribeRss: 'Subscribe via RSS',
-  subscribeCalendar: 'Subscribe to calendar',
-  watchRecording: 'Watch',
-  viewSlides: 'Slides',
-  hasRecording: 'Recording available',
-  talks: 'Talks',
-  talksLead: 'Every talk from our past events, with recordings and slides where we have them.',
-  learnMore: 'Learn more',
-  joinChat: 'Join the chat',
-  speakerInviteTitle: 'Your name here?',
-  speakerInviteBody: 'We are always looking for new voices. Lightning talks welcome, and we will help you prepare.',
-  subscribeRssTitle: 'Follow new posts in any feed reader',
-  noPosts: 'No posts yet, check back soon.',
-  ourSpeaker: 'Our speaker',
-  minRead: '{n} min read',
-  authorsBy: 'By',
+  skipToContent: 'Przejdź do treści',
+  primaryNav: 'Menu główne',
+  toggleMenu: 'Przełącz menu',
+  nextMeetup: 'Na pierwszym planie',
+  venueTba: 'Miejsce do potwierdzenia',
+  eventCancelled: 'Odwołane',
+  rsvp: 'Zobacz',
+  rsvpExternal: 'Czytaj więcej',
+  allEvents: 'Wszystkie wydarzenia',
+  allSpeakers: 'Wszyscy rozmówcy',
+  allVenues: 'Wszystkie miejsca',
+  allOrganizers: 'Cała redakcja',
+  comingUp: 'Nadchodzące',
+  upcomingEvents: 'Wydarzenia w gminie',
+  upcomingLead: 'Zapowiedzi spotkań, konsultacji i lokalnych inicjatyw.',
+  noUpcomingEvents: 'Brak wydarzeń w kalendarzu. Wróć wkrótce po nowe zapowiedzi.',
+  lookingBack: 'Archiwum',
+  pastEvents: 'Minione wydarzenia',
+  venueWanted: 'Szukamy miejsca',
+  confirmed: 'Potwierdzone',
+  fromTheBlog: 'Najnowszy artykuł',
+  latestFromCommunity: 'Co nowego w Lubszy',
+  readTheBlog: 'Przejdź do archiwum',
+  allPosts: 'Wszystkie artykuły',
+  filterLabel: 'Filtr:',
+  filterAll: 'Wszystkie',
+  subscribeRss: 'RSS',
+  subscribeCalendar: 'Kalendarz',
+  watchRecording: 'Nagranie',
+  viewSlides: 'Materiały',
+  hasRecording: 'Dostępne nagranie',
+  talks: 'Materiały',
+  talksLead: 'Nagrania i materiały z lokalnych spotkań.',
+  learnMore: 'Czytaj więcej',
+  joinChat: 'Dołącz do redakcji',
+  speakerInviteTitle: 'Masz temat?',
+  speakerInviteBody: 'Napisz do nas, jeśli chcesz opisać lokalną inicjatywę albo wydarzenie.',
+  subscribeRssTitle: 'Obserwuj nowe artykuły w czytniku RSS',
+  noPosts: 'Nie ma jeszcze artykułów. Wróć wkrótce.',
+  ourSpeaker: 'Rozmówca',
+  minRead: '{n} min czytania',
+  authorsBy: 'Autor',
   listSeparator: ', ',
-  listSeparatorFinal: ' & ',
-  posts: 'Posts',
-  guest: 'Guest',
-  website: 'Website',
-  previewLabel: 'Preview',
-  previewBanner: 'This is a preview. Nothing here is published yet.',
-  checklist: 'Checklist',
-  copyCode: 'Copy code',
-  checklistDone: 'done',
-  writtenBy: 'Written by {name}',
+  listSeparatorFinal: ' i ',
+  posts: 'Artykuły',
+  guest: 'Gość',
+  website: 'Strona',
+  checklist: 'Lista',
+  copyCode: 'Kopiuj kod',
+  checklistDone: 'gotowe',
+  writtenBy: 'Autor: {name}',
   eyebrowBlog: 'Blog',
-  eyebrowEvents: 'Events',
-  eyebrowAuthor: 'Author',
-  eyebrowDocs: 'Docs',
+  eyebrowEvents: 'Wydarzenia',
+  eyebrowAuthor: 'Autor',
+  eyebrowDocs: 'Poradnik',
   eyebrowTag: 'Tag',
-  taggedCount: '{n} post(s) tagged {tag}',
-  speakers: 'Speakers',
-  eyebrowSpeaker: 'Speaker',
-  eyebrowOrganizer: 'Organizer',
-  sessionsBy: 'Sessions by {name}',
-  eyebrowVenue: 'Venue',
-  gettingThere: 'Getting there & access',
-  wheelchairAccessible: 'Wheelchair accessible',
-  transit: 'Transit',
+  taggedCount: '{n} artykuł(y) z tagiem {tag}',
+  speakers: 'Rozmówcy',
+  eyebrowSpeaker: 'Rozmówca',
+  eyebrowOrganizer: 'Redakcja',
+  sessionsBy: 'Materiały: {name}',
+  eyebrowVenue: 'Miejsce',
+  gettingThere: 'Dojazd i dostępność',
+  wheelchairAccessible: 'Dostępne dla osób z niepełnosprawnościami',
+  transit: 'Transport',
   parking: 'Parking',
-  venueEvents: 'Events held here',
-  beforeYouArrive: 'Before you arrive',
-  postNavigation: 'More posts',
-  newerPost: 'Newer post',
-  olderPost: 'Older post',
-  paginationLabel: 'Pagination',
-  paginationPrev: 'Previous',
-  paginationNext: 'Next',
+  venueEvents: 'Wydarzenia w tym miejscu',
+  beforeYouArrive: 'Przed przyjściem',
+  postNavigation: 'Więcej artykułów',
+  newerPost: 'Nowszy artykuł',
+  olderPost: 'Starszy artykuł',
+  paginationLabel: 'Paginacja',
+  paginationPrev: 'Poprzednia',
+  paginationNext: 'Następna',
 };
 
-/* List pagination size. Mirrors Hugo's [pagination] pagerSize (see PARITY.md);
-   10 is Hugo's default. The flavored demos use 3 to show the pager. */
 export const PAGINATION = { pageSize: 10 };
 
-/* Renameable content sections: point post-author bylines or the homepage
-   team grid at a differently-named collection (must exist in your
-   content.config.ts). Defaults are the theme's own section names.
-   Hugo parity: [params.sections] (see PARITY.md). */
 export const SECTIONS_MAP = {
   authors: 'authors',
   team: 'organizers',
 };
 
-/* Re-brand the whole site here, see /docs/theming/ on the theme site.
-   Empty = the theme's default identity (marquee gold, sunglass black,
-   periwinkle). Example:
-   { primary: "#0f766e", surfaceWash: "#d7ece9", fontDisplay: "Quantico, Inter, sans-serif" } */
-export const BRAND: Record<string, string> = {};
+export const BRAND: Record<string, string> = {
+  primary: "#2563eb",
+  secondary: "#16a34a",
+  surfaceWash: "#dbeafe",
+  surfaceSoft: "#eff6ff",
+  fontDisplay: "Inter, system-ui, sans-serif",
+};
 
 export const NAV: {
   label: string;
   href: string;
   children?: { label: string; href: string }[];
 }[] = [
-  { label: 'Start here', href: '/start/' },
-  {
-    label: 'About',
-    href: '/about/',
-    children: [
-      { label: 'About us', href: '/about/' },
-      { label: 'Organizers', href: '/organizers/' },
-    ],
-  },
-  { label: 'Blog', href: '/blog/' },
-  { label: 'Events', href: '/events/' },
-  { label: 'Talks', href: '/talks/' },
-  { label: 'Handbook', href: '/handbook/' },
+  { label: 'Start', href: '/' },
+  { label: 'Aktualności', href: '/blog/' },
+  { label: 'Galeria', href: '/galeria/' },
+  { label: 'Archiwum', href: '/blog/' },
+  { label: 'O portalu', href: '/about/' },
+  { label: 'Dodaj temat', href: '/get-involved/' },
 ];
 
-export const CTA = { label: 'RSVP', url: 'https://example.com/rsvp', icon: 'fa-solid fa-calendar' };
+export const CTA = { label: 'Dodaj temat', url: '/get-involved/', icon: 'fa-solid fa-pen-to-square' };
 
 export const SOCIAL = [
-  { label: 'Instagram', icon: 'fa-brands fa-instagram', url: 'https://example.com' },
-  { label: 'Mastodon', icon: 'fa-brands fa-mastodon', url: 'https://example.com' },
-  { label: 'RSS', icon: 'fa-solid fa-rss', url: '/rss.xml' },
-  { label: 'Email', icon: 'fa-solid fa-envelope', url: 'mailto:hello@example.com' },
+  { label: "Email", icon: "fa-solid fa-envelope", url: "mailto:redakcja@example.com" },
+  { label: "RSS", icon: "fa-solid fa-rss", url: "/rss.xml" },
 ];
 
 export const FOOTER = {
-  tagline: "Your community's motto goes here",
+  tagline: "Lokalne sprawy, ludzie i zdjęcia w jednym miejscu.",
   credit: { label: 'Popular. An Astro theme by Mariatta.', url: 'https://popular.mariatta.ca/' },
   columns: [
-    { title: 'Community', links: [
-      { label: 'About us', href: '/about/' },
-      { label: 'Blog', href: '/blog/' },
-      { label: 'Code of Conduct', href: '/code-of-conduct/' },
+    { title: 'Portal', links: [
+      { label: 'Aktualności', href: '/blog/' },
+      { label: 'Galeria', href: '/galeria/' },
+      { label: 'O portalu', href: '/about/' },
     ]},
-    { title: 'Get involved', links: [
-      { label: 'Host a session', href: '/get-involved/' },
-      { label: 'Offer a venue', href: '/get-involved/' },
-      { label: 'Organizers', href: '/organizers/' },
+    { title: 'Społeczność', links: [
+      { label: 'Dodaj temat', href: '/get-involved/' },
+      { label: 'Kodeks dyskusji', href: '/code-of-conduct/' },
+      { label: 'RSS', href: '/rss.xml' },
     ]},
-    { title: 'Organizers', links: [
-      { label: 'Organizer Handbook', href: '/handbook/' },
-      { label: 'Meetup Runbooks', href: '/runbooks/' },
+    { title: 'Propozycje rozwoju', links: [
+      { label: 'Archiwum artykułów', href: '/blog/' },
+      { label: 'Kalendarz wydarzeń', href: '/events/' },
     ]},
   ],
 };
 
 /** Support box at the bottom of blog posts, null hides it. */
-export const SUPPORT = null;
+export const SUPPORT = {
+  badge: 'Masz informację?',
+  text: 'Wyślij temat, zdjęcie albo krótką relację z wydarzenia w gminie Lubsza.',
+  ctas: [{ label: 'Napisz do redakcji', url: 'mailto:redakcja@example.com', variant: 'primary' }],
+};
 
 /** Section list-page headers. */
 export const SECTIONS = {
-  blog: { eyebrow: 'Blog', title: 'Blog', lead: 'Recaps and news from your community.' },
-  events: { eyebrow: 'Events', title: 'Events', lead: 'Upcoming gatherings. All events are free, and newcomers are always welcome.' },
-  organizers: { eyebrow: 'The team', title: 'Organizers', lead: 'Your community is run by volunteers. Want to help? Say hi.' },
-  speakers: { eyebrow: 'Speakers', title: 'Speakers', lead: 'Everyone who has taken the mic at one of our gatherings.' },
-  venues: { eyebrow: 'Venues', title: 'Venues', lead: 'The rooms that host us.' },
+  blog: { eyebrow: 'Aktualności', title: 'Archiwum artykułów', lead: 'Wszystkie wpisy z portalu Lubsza Lokalnie, od najnowszych do najstarszych.' },
+  events: { eyebrow: 'Kalendarz', title: 'Wydarzenia lokalne', lead: 'Zapowiedzi inicjatyw, spotkań i wydarzeń w gminie Lubsza.' },
+  organizers: { eyebrow: 'Redakcja', title: 'Zespół portalu', lead: 'Osoby odpowiedzialne za prowadzenie i moderację portalu.' },
+  speakers: { eyebrow: 'Rozmówcy', title: 'Lokalni rozmówcy', lead: 'Mieszkańcy i goście, których historie pojawiły się na portalu.' },
+  venues: { eyebrow: 'Miejsca', title: 'Miejsca w gminie', lead: 'Przestrzenie, o których piszemy lub w których odbywają się wydarzenia.' },
 };
 
 export const HOME = {
   hero: {
-    eyebrow: "Your · Community · Here",
-    title: "A warm welcome to your community",
-    lead: "Replace this with one friendly paragraph about who you are and who's welcome (hint: everyone).",
-    image: '/images/hero.png',
+    eyebrow: "Gmina Lubsza · Lokalny blog · Galeria",
+    title: "Lubsza Lokalnie, nowoczesny portal dla mieszkańców",
+    lead: "Czytaj najnowsze artykuły, odkrywaj lokalne inicjatywy i dodawaj własne tematy do wspólnego archiwum gminy Lubsza.",
+    image: '/images/lubsza-hero.svg',
+    imageAlt: 'Ilustracja portalu Lubsza Lokalnie',
     ctas: [
-      { label: 'RSVP', url: 'https://example.com/rsvp', icon: 'fa-solid fa-calendar', variant: 'primary' },
-      { label: 'About us', url: '/about/', variant: 'outline' },
+      { label: 'Czytaj najnowsze', url: '/blog/', icon: 'fa-solid fa-newspaper', variant: 'primary' },
+      { label: 'Dodaj artykuł', url: '/get-involved/', variant: 'outline' },
     ],
   },
-  /* @pastEventCount resolves at build to the number of past events, the
-     social-proof pattern (§9). @count:<section> also works. */
-  stats: [{ value: "@pastEventCount", label: "events hosted" }, { value: "2026", label: "founded" }, { value: "All", label: "welcome" }, { value: "Free", label: "to attend" }],
-  featuresHead: { eyebrow: 'What we do', title: "What your community is all about", lead: 'Three cards, three reasons to show up.' },
+  stats: [{ value: "4", label: "startowe artykuły" }, { value: "1", label: "galeria" }, { value: "RSS", label: "dla czytelników" }, { value: "PL", label: "język portalu" }],
+  nextPostsHead: { eyebrow: 'Archiwum', title: 'Następne artykuły' },
+  tagsHead: { eyebrow: 'Tematy', title: 'Przeglądaj po tagach' },
+  featuresHead: { eyebrow: 'Co znajdziesz', title: "Portal gotowy do rozbudowy", lead: 'Na start przygotowano blog, archiwum, galerię i miejsce na zgłoszenia od mieszkańców.' },
   features: [
-    { icon: "fa-solid fa-people-group", title: "Meet", body: "Describe your regular gathering." },
-    { icon: "fa-solid fa-hand-sparkles", title: "Make", body: "Describe your hands-on activity." },
-    { icon: "fa-solid fa-heart", title: "Belong", body: "Describe your community's spirit." },
-  ],
-  /* Optional: quotes from members. Delete both keys to hide the section. */
-  testimonialsHead: { eyebrow: 'Kind words', title: 'What members say' },
-  testimonials: [
-    { quote: "A short quote from a happy member goes here.", name: "Member name", role: "A few words about them" },
-    { quote: "Another member quote goes here.", name: "Member name", role: "A few words about them" },
+    { icon: "fa-solid fa-newspaper", title: "Artykuły", body: "Publikuj wiadomości, wywiady, relacje i zapowiedzi z miejscowości gminy Lubsza." },
+    { icon: "fa-solid fa-box-archive", title: "Archiwum", body: "Wszystkie wpisy trafiają do archiwum bloga z tagami i kanałem RSS." },
+    { icon: "fa-solid fa-images", title: "Galeria", body: "Dodawaj zdjęcia z wydarzeń, plenerów i inicjatyw mieszkańców." },
   ],
   getInvolved: {
-    eyebrow: 'Community',
-    title: "There's a place for everyone here",
-    lead: "Host a session, offer a venue, or just show up.",
+    eyebrow: 'Współtwórz portal',
+    title: "Masz zdjęcie, temat albo relację z Lubszy?",
+    lead: "Prześlij pomysł redakcji. Kolejnym krokiem może być panel CMS, na przykład Keystatic albo Decap CMS, żeby dodawać wpisy bez edycji kodu.",
     ctas: [
-      { label: 'Get involved', url: '/get-involved/', variant: 'primary' },
+      { label: 'Zaproponuj temat', url: '/get-involved/', variant: 'primary' },
+      { label: 'O portalu', url: '/about/', variant: 'outline' },
     ],
   },
 };

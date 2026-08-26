@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+  <title id="title">Plan rozwoju portalu</title>
+  <desc id="desc">Ilustracja mapy drogowej z punktami symbolizującymi kolejne funkcje portalu.</desc>
+  <rect width="900" height="520" rx="36" fill="#f8fafc"/>
+  <path d="M130 380c105-155 205-40 310-175 95-122 175-52 330-105" fill="none" stroke="#2563eb" stroke-width="22" stroke-linecap="round" stroke-dasharray="2 46"/>
+  <g font-family="Inter, Arial, sans-serif" font-weight="800" font-size="28" fill="#0f172a">
+    <circle cx="130" cy="380" r="46" fill="#bbf7d0"/><text x="130" y="390" text-anchor="middle">1</text>
+    <circle cx="355" cy="285" r="46" fill="#dbeafe"/><text x="355" y="295" text-anchor="middle">2</text>
+    <circle cx="565" cy="170" r="46" fill="#bbf7d0"/><text x="565" y="180" text-anchor="middle">3</text>
+    <circle cx="770" cy="100" r="46" fill="#dbeafe"/><text x="770" y="110" text-anchor="middle">4</text>
+  </g>
+  <rect x="210" y="365" width="260" height="54" rx="18" fill="#fff"/><rect x="625" y="235" width="190" height="54" rx="18" fill="#fff"/>
+</svg>

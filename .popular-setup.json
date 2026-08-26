@@ -1,0 +1,23 @@
+{
+  "base_url": "https://lubsza-lokalnie.pages.dev/",
+  "brand_primary": "#2563eb",
+  "chat": "/get-involved/",
+  "coc_choice": "Standardowe zasady życzliwej, rzeczowej dyskusji społeczności lokalnej.",
+  "coc_contact": "redakcja@example.com",
+  "community_name": "Lubsza Lokalnie",
+  "logo": "/images/logo.png",
+  "repo_home": "GitHub repository connected to Cloudflare Pages for the Lubsza local community blog",
+  "rsvp_home": "/blog/",
+  "social": [
+    {
+      "label": "Email",
+      "url": "mailto:redakcja@example.com"
+    },
+    {
+      "label": "RSS",
+      "url": "/rss.xml"
+    }
+  ],
+  "speakers_invite": false,
+  "tagline": "Nowoczesny blog o sprawach gminy Lubsza, lokalnych inicjatywach i codziennym życiu mieszkańców."
+}
