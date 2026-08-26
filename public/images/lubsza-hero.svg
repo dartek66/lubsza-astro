@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Baner portalu Lubsza Lokalnie</title>
+  <desc id="desc">Nowoczesna ilustracja lokalnego portalu z krajobrazem, domami, zielenią i kartami artykułów.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#dbeafe"/><stop offset="1" stop-color="#f0fdf4"/></linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#eff6ff"/></linearGradient>
+  </defs>
+  <rect width="1200" height="760" rx="48" fill="url(#sky)"/>
+  <circle cx="1010" cy="130" r="70" fill="#fde68a"/>
+  <path d="M0 500c160-90 310-115 470-75 145 36 250 23 390-45 120-58 225-66 340-30v410H0Z" fill="#bbf7d0"/>
+  <path d="M0 578c190-55 355-54 525 2 130 43 255 38 390-15 100-40 190-49 285-25v220H0Z" fill="#86efac"/>
+  <path d="M0 645c170-42 315-40 435 6 180 68 335 63 520-18 88-39 168-46 245-22v149H0Z" fill="#2563eb" opacity=".78"/>
+  <g transform="translate(86 138)">
+    <rect width="505" height="330" rx="30" fill="url(#card)" stroke="#bfdbfe" stroke-width="4"/>
+    <rect x="36" y="42" width="210" height="26" rx="13" fill="#2563eb"/>
+    <rect x="36" y="94" width="410" height="42" rx="18" fill="#0f172a"/>
+    <rect x="36" y="154" width="360" height="22" rx="11" fill="#64748b"/>
+    <rect x="36" y="190" width="290" height="22" rx="11" fill="#94a3b8"/>
+    <rect x="36" y="246" width="150" height="48" rx="24" fill="#16a34a"/>
+    <text x="111" y="277" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="700" fill="#fff">Czytaj</text>
+  </g>
+  <g transform="translate(690 155)">
+    <rect width="340" height="90" rx="24" fill="#ffffff" opacity=".95"/>
+    <rect x="28" y="28" width="54" height="34" rx="12" fill="#2563eb"/>
+    <rect x="105" y="25" width="190" height="16" rx="8" fill="#0f172a"/>
+    <rect x="105" y="51" width="145" height="12" rx="6" fill="#94a3b8"/>
+    <rect y="122" width="410" height="92" rx="24" fill="#ffffff" opacity=".95"/>
+    <rect x="28" y="151" width="54" height="34" rx="12" fill="#16a34a"/>
+    <rect x="105" y="147" width="230" height="16" rx="8" fill="#0f172a"/>
+    <rect x="105" y="174" width="185" height="12" rx="6" fill="#94a3b8"/>
+  </g>
+  <g fill="#1e293b">
+    <rect x="740" y="485" width="70" height="80" rx="8"/>
+    <path d="M720 495l55-45 55 45Z"/>
+    <rect x="870" y="455" width="82" height="110" rx="8"/>
+    <path d="M846 468l65-52 65 52Z"/>
+  </g>
+</svg>
